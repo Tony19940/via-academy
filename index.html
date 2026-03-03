@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision International Academy | 维亚国际学院</title>
+    <meta name="description" content="VIA维亚国际学院 - 致力于为孩子们提供个性化、高质量的语言教育。小班制或一对一授课，灵活时间安排。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">VIA</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">关于VIA</a>
+                <a href="#teachers" class="nav-link">教师团队</a>
+                <a href="#curriculum" class="nav-link">课程体系</a>
+                <a href="#faq" class="nav-link">常见问题</a>
+                <a href="#contact" class="nav-link nav-link-cta">联系我们</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="badge-dot"></span>
+                在线英语教育领导品牌
+            </div>
+            <h1 class="hero-title" data-aos="fade-up">
+                <span class="title-line">Vision International</span>
+                <span class="title-line title-accent">Academy</span>
+                <span class="title-cn">维亚国际学院</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-delay="200">
+                致力于为孩子们提供个性化、高质量的语言教育<br>
+                开启你的语言之旅，随时随地提升英语水平
+            </p>
+            <div class="hero-actions" data-aos="fade-up" data-delay="400">
+                <a href="#contact" class="btn btn-primary">
+                    <span>开始学习</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#curriculum" class="btn btn-secondary">
+                    <span>了解课程</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-delay="600">
+                <div class="stat">
+                    <span class="stat-number" data-count="9">0</span>
+                    <span class="stat-label">外教老师</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label">课程体系</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="6">0</span>
+                    <span class="stat-label">国家师资</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+            <div class="hero-img-wrapper">
+                <img src="hero.png" alt="VIA在线课堂" loading="eager">
+                <div class="hero-img-overlay"></div>
+            </div>
+            <div class="floating-card card-1">
+                <span class="card-icon">🇬🇧</span>
+                <span class="card-text">英国外教</span>
+            </div>
+            <div class="floating-card card-2">
+                <span class="card-icon">📚</span>
+                <span class="card-text">牛津教材</span>
+            </div>
+            <div class="floating-card card-3">
+                <span class="card-icon">🌍</span>
+                <span class="card-text">全球视野</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">关于我们</span>
+                <h2 class="section-title">关于 <span class="text-gradient">VIA</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="about-lead">
+                        维亚国际学院 (VIA：Vision International Academy) 致力于为孩子们提供个性化、高质量的语言教育。
+                    </p>
+                    <p>我们通过小班制或一对一的授课形式，针对每位学生的需求设计课程，确保学习效果。</p>
+                    <p>我们的目标是培养学生对语言学习的兴趣与信心，帮助他们成功踏上语言学习的旅程。</p>
+                    <p>我们采用灵活的时间安排，并为学生提供全面的教学资源和支持。</p>
+                </div>
+                <div class="about-features" data-aos="fade-left">
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>小班/一对一</h3>
+                        <p>针对每位学生的需求设计课程</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>个性化教学</h3>
+                        <p>培养语言学习的兴趣与信心</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">⏰</div>
+                        <h3>灵活安排</h3>
+                        <p>基于老师和学生的共同时间决定</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">📖</div>
+                        <h3>全面资源</h3>
+                        <p>提供对应课程的电子版教材</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="section teachers" id="teachers">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">师资力量</span>
+                <h2 class="section-title">教师<span class="text-gradient">团队</span></h2>
+                <p class="section-desc">来自英国、美国、加拿大、澳大利亚、南非、爱尔兰等英语母语国家的专业外教</p>
+            </div>
+            <div class="teacher-carousel" data-aos="fade-up">
+                <div class="teacher-track" id="teacherTrack">
+                    <!-- Teacher 1: Lee -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">L</div>
+                            <span class="teacher-flag" title="British">🇬🇧</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Lee</h3>
+                            <span class="teacher-nationality">英国 · British</span>
+                            <ul class="teacher-quals">
+                                <li>在东南亚生活和旅行超过5年</li>
+                                <li>持有TEFL证书</li>
+                                <li>丰富的线上线下教学经验</li>
+                                <li>曾服役于英国皇家海军</li>
+                                <li>热爱英语教学与知识分享</li>
+                            </ul>
+                            <p class="teacher-quote">"语言学习虽有挑战，但每位学生的努力都值得肯定。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 2: William Barton -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">W</div>
+                            <span class="teacher-flag" title="British">🇬🇧</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher William</h3>
+                            <span class="teacher-nationality">英国 · British</span>
+                            <ul class="teacher-quals">
+                                <li>CELTA认证（剑桥大学）</li>
+                                <li>动物护理和旅游导游背景</li>
+                                <li>注重以进步为导向的教学</li>
+                                <li>能为课堂带来独特视角</li>
+                            </ul>
+                            <p class="teacher-quote">"教学的美妙在于看到学生不断进步。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 3: Liam -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">L</div>
+                            <span class="teacher-flag" title="South African">🇿🇦</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Liam</h3>
+                            <span class="teacher-nationality">南非 · South African</span>
+                            <ul class="teacher-quals">
+                                <li>小学教育专家</li>
+                                <li>在线学生互动专家</li>
+                                <li>擅长激发学生学习热情</li>
+                                <li>创造性的教学方法</li>
+                            </ul>
+                            <p class="teacher-quote">"每个孩子都有独特的学习方式。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 4: Evelyn -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">E</div>
+                            <span class="teacher-flag" title="American">🇺🇸</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Evelyn</h3>
+                            <span class="teacher-nationality">美国 · American</span>
+                            <ul class="teacher-quals">
+                                <li>创意教学专家</li>
+                                <li>专注于幼儿到中级学习者</li>
+                                <li>善于运用多种教学工具</li>
+                                <li>注重培养学生自信心</li>
+                            </ul>
+                            <p class="teacher-quote">"创造力是语言学习的最佳伙伴。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 5: Sarah -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">S</div>
+                            <span class="teacher-flag" title="Australian">🇦🇺</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Sarah</h3>
+                            <span class="teacher-nationality">澳大利亚 · Australian</span>
+                            <ul class="teacher-quals">
+                                <li>8年以上ESL教学经验</li>
+                                <li>TESOL认证</li>
+                                <li>丰富的跨文化教学经验</li>
+                                <li>耐心且专注的教学风格</li>
+                            </ul>
+                            <p class="teacher-quote">"教育不仅是知识的传递，更是心灵的启迪。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 6: James -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">J</div>
+                            <span class="teacher-flag" title="British">🇬🇧</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher James</h3>
+                            <span class="teacher-nationality">英国 · British</span>
+                            <ul class="teacher-quals">
+                                <li>学术英语专家</li>
+                                <li>丰富的教学经验</li>
+                                <li>系统化的教学方法</li>
+                                <li>注重学生全面发展</li>
+                            </ul>
+                            <p class="teacher-quote">"学术严谨与趣味教学并重。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 7: Chloe -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">C</div>
+                            <span class="teacher-flag" title="Canadian">🇨🇦</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Chloe</h3>
+                            <span class="teacher-nationality">加拿大 · Canadian</span>
+                            <ul class="teacher-quals">
+                                <li>儿童发展教育专家</li>
+                                <li>温馨的教学氛围</li>
+                                <li>善于与学生建立信任</li>
+                                <li>创造性的课堂活动设计</li>
+                            </ul>
+                            <p class="teacher-quote">"每一堂课都是一次美好的冒险。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 8: Oliver -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">O</div>
+                            <span class="teacher-flag" title="Irish">🇮🇪</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Oliver</h3>
+                            <span class="teacher-nationality">爱尔兰 · Irish</span>
+                            <ul class="teacher-quals">
+                                <li>学术英语教学专家</li>
+                                <li>丰富的国际教学经验</li>
+                                <li>生动有趣的教学风格</li>
+                                <li>注重学生口语表达能力</li>
+                            </ul>
+                            <p class="teacher-quote">"语言是通往世界的桥梁。"</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 9: Sophie -->
+                    <div class="teacher-card glass-card">
+                        <div class="teacher-avatar">
+                            <div class="avatar-placeholder">S</div>
+                            <span class="teacher-flag" title="British">🇬🇧</span>
+                        </div>
+                        <div class="teacher-info">
+                            <h3 class="teacher-name">Teacher Sophie</h3>
+                            <span class="teacher-nationality">英国 · British</span>
+                            <ul class="teacher-quals">
+                                <li>儿童教育发展专家</li>
+                                <li>关注学生情感发展</li>
+                                <li>温柔且有耐心的教学方式</li>
+                                <li>擅长激发学生潜能</li>
+                            </ul>
+                            <p class="teacher-quote">"用爱和耐心点亮每个孩子的未来。"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevTeacher" aria-label="Previous teacher">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="carousel-dots" id="teacherDots"></div>
+                    <button class="carousel-btn next" id="nextTeacher" aria-label="Next teacher">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section class="section curriculum" id="curriculum">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">课程体系</span>
+                <h2 class="section-title">专业<span class="text-gradient">教材</span></h2>
+                <p class="section-desc">采用全球认可的优质教材体系，覆盖4-18岁全年龄段</p>
+            </div>
+            <div class="curriculum-grid">
+                <!-- Oxford Phonics World -->
+                <div class="course-card glass-card" data-aos="fade-up" data-delay="0">
+                    <div class="course-age">4-7岁</div>
+                    <div class="course-icon">🔤</div>
+                    <h3 class="course-title">《Oxford Phonics World》</h3>
+                    <p class="course-publisher">牛津大学出版社</p>
+                    <p class="course-desc">零基础启蒙教材，通过自然拼读法、游戏和动画，帮助幼儿建立英语语音基础。适合刚开始接触英语的小朋友。</p>
+                    <div class="course-tags">
+                        <span class="tag">自然拼读</span>
+                        <span class="tag">启蒙教育</span>
+                        <span class="tag">趣味学习</span>
+                    </div>
+                </div>
+                <!-- Power Up -->
+                <div class="course-card glass-card" data-aos="fade-up" data-delay="100">
+                    <div class="course-age">6-12岁</div>
+                    <div class="course-icon">⚡</div>
+                    <h3 class="course-title">《Power Up》</h3>
+                    <p class="course-publisher">剑桥大学出版社</p>
+                    <p class="course-desc">全面的四项技能课程（听、说、读、写），注重自主学习能力培养。帮助学生建立系统的英语基础。</p>
+                    <div class="course-tags">
+                        <span class="tag">四项技能</span>
+                        <span class="tag">自主学习</span>
+                        <span class="tag">剑桥体系</span>
+                    </div>
+                </div>
+                <!-- Oxford Discover -->
+                <div class="course-card glass-card" data-aos="fade-up" data-delay="200">
+                    <div class="course-age">6-12岁</div>
+                    <div class="course-icon">🔍</div>
+                    <h3 class="course-title">《Oxford Discover》</h3>
+                    <p class="course-publisher">牛津大学出版社</p>
+                    <p class="course-desc">探究式课程，通过科学、文化等真实世界话题，培养批判性思维能力。让孩子在探索中学习英语。</p>
+                    <div class="course-tags">
+                        <span class="tag">探究学习</span>
+                        <span class="tag">批判思维</span>
+                        <span class="tag">跨学科</span>
+                    </div>
+                </div>
+                <!-- Think -->
+                <div class="course-card glass-card" data-aos="fade-up" data-delay="300">
+                    <div class="course-age">13-18岁</div>
+                    <div class="course-icon">💡</div>
+                    <h3 class="course-title">《Think》</h3>
+                    <p class="course-publisher">剑桥大学出版社</p>
+                    <p class="course-desc">青少年专用课程，强调21世纪技能：创造力、协作能力和高阶批判性思维。为未来发展奠基。</p>
+                    <div class="course-tags">
+                        <span class="tag">21世纪技能</span>
+                        <span class="tag">青少年</span>
+                        <span class="tag">高阶思维</span>
+                    </div>
+                </div>
+                <!-- Reading Explorer -->
+                <div class="course-card glass-card" data-aos="fade-up" data-delay="400">
+                    <div class="course-age">13-18岁</div>
+                    <div class="course-icon">🌎</div>
+                    <h3 class="course-title">《Reading Explorer》</h3>
+                    <p class="course-publisher">国家地理学习</p>
+                    <p class="course-desc">高级阅读技能培养教材，采用国家地理精选故事和全球摄影作品，拓展国际视野。CEFR A2-B2级别。</p>
+                    <div class="course-tags">
+                        <span class="tag">国家地理</span>
+                        <span class="tag">阅读技能</span>
+                        <span class="tag">CEFR</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">答疑解惑</span>
+                <h2 class="section-title">常见<span class="text-gradient">问题</span></h2>
+            </div>
+            <div class="faq-list" data-aos="fade-up">
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">01</span>
+                        <span>我们提供哪些语言课程？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们提供英语、法语和西班牙语课程。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">02</span>
+                        <span>这些课程适合什么年龄段的学生？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们的学生主要年龄段是5~12岁。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">03</span>
+                        <span>课程时间是如何安排的？是个性化还是按照固定时间表？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>课程时间是灵活的，基于老师和学生的共同时间决定。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">04</span>
+                        <span>教师团队都有哪些资质和经验？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们的老师均来自母语国家，在各自领域有丰富的教学经验以及专业认证。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">05</span>
+                        <span>使用哪种在线教学平台？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们使用Classin平台上课，支持手机、平板，个人电脑等设备，出现问题我们也会提供相应的技术支持。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">06</span>
+                        <span>关于教材</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们提供对应课程的电子版教材。</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question" aria-expanded="false">
+                        <span class="faq-number">07</span>
+                        <span>学生是否可以试听课？</span>
+                        <svg class="faq-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们提供试听课，需缴纳一节课的费用即可参加。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="section cta" id="contact">
+        <div class="container">
+            <div class="cta-card glass-card-dark" data-aos="zoom-in">
+                <div class="cta-content">
+                    <h2 class="cta-title">VIA英语在线培训</h2>
+                    <p class="cta-subtitle">开启你的语言之旅</p>
+                    <p class="cta-desc">随时随地，提升您的英语水平！</p>
+                    <div class="cta-wechat">
+                        <div class="wechat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-7.062-6.122zm-2.18 2.768c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982z"/></svg>
+                        </div>
+                        <div class="wechat-info">
+                            <span class="wechat-label">微信联系我们</span>
+                            <span class="wechat-id">VIA_Academy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-decoration">
+                    <div class="deco-circle deco-1"></div>
+                    <div class="deco-circle deco-2"></div>
+                    <div class="deco-circle deco-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎓</span>
+                    <span class="footer-logo-text">Vision International Academy</span>
+                </div>
+                <p class="footer-copyright">© 2025 Vision International Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
